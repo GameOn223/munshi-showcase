@@ -4,7 +4,7 @@
 
 - **Try it:** [munshi-xi.vercel.app](https://munshi-xi.vercel.app)
 - **Android app:** grab `Munshi.apk` from the [latest release](../../releases/latest)
-- **Pitch deck:** [`pitch/Munshi-Finale.pptx`](pitch/Munshi-Finale.pptx), plus the round 1 deck
+- **Pitch deck:** [`pitch/Munshi-Finale.pptx`](pitch/Munshi-Finale.pptx)
 - **Demo video (1:55):** [`video/Munshi-demo.mp4`](video/Munshi-demo.mp4)
 
 ---
@@ -52,7 +52,6 @@ This repo is a showcase. The source code is private.
 
 ```
 pitch/   Munshi-Finale.pptx     finale deck, one slide per judging area
-         Munshi-Round1.pptx     round 1 deck
 video/   Munshi-demo.mp4        1:55 demo video
 ```
 
