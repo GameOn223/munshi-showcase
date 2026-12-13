@@ -19,15 +19,49 @@ Khata apps exist, but they ask a busy owner to stop and type, often on English-h
 
 ## The solution
 
-Munshi is a khata you speak to.
+Munshi is a khata you speak to. The owner says what happened, Munshi reads it back, and it's saved once they say *haan*. Then Munshi helps get the money back. It runs on the web and as an Android app.
 
-- **Say it, hear it, confirm it.** "Ravi ko 200 udhaar, aur Sunita ne 300 diye." Munshi reads both entries back and saves them only after the owner says *haan*. Anything over ₹5,000 needs a second yes.
-- **In the owner's language.** Hindi, Gujarati, Hinglish and eight more Indian languages, mixed however people actually speak.
-- **Built for a messy counter.** No name? The entry goes to *Anjaan Grahak* and can be moved later by voice. Wrong amount? Just say so. UPI payments are picked up from bank SMS. "Aaj kitna bika?" gets a spoken answer and a dashboard.
-- **Getting paid.** Munshi can phone a customer and tell them what's due in its own voice. They press 1 to pay today or 2 for this week, and the promise lands in their khata. If they press 1, a WhatsApp message with the amount and a UPI pay link is ready for the owner to send with one tap.
-- **Keeps working.** If the AI is unavailable a simpler backup keeps entries going, and typed entries wait on the phone when there's no network.
+## Features
 
-It runs on the web and as an Android app, and the same khata stays in sync across phones.
+### Talk to your khata
+
+- **Udhaar, payments, sales and expenses, all by voice.** "Ravi ko 200 udhaar", "Sunita ne 300 diye", "50 ka doodh becha", "bijli ka bill 800".
+- **Several entries in one sentence.** "Ravi ko 200 udhaar, aur Sunita ne 300 diye" becomes two entries, read back together and saved with one *haan*.
+- **Nothing saved without a yes.** Every name and amount is read back out loud first. Anything over ₹5,000 needs a second yes, and an amount the owner never said is never saved.
+- **In the owner's language.** Hindi, Gujarati, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia and English, plus Hinglish and other mixes. Munshi answers out loud in the same language.
+- **Names matched by sound.** Ramesh, रमेश and રમેશભાઈ are the same customer, and close calls become a question instead of a guess.
+- **Anjaan Grahak.** "200 udhaar" with no name goes to one bucket for customers the owner can't name, with the time of each entry. Later, "anjaan wali 200 Ravi ki thi" moves it to Ravi.
+- **Fix it by voice.** "Sunita wala 500 nahi, 50 tha" corrects an older entry. Entries can be deleted the same way.
+- **Aur kuch?** After answering, Munshi asks if there's more and keeps listening. "Bas" ends it.
+
+### Reminder calls
+
+- **Munshi makes the call.** Say "Ravi ko call karke yaad dilao" and Munshi rings Ravi's phone for real.
+- **In its own voice.** It greets him by name, says which shop is calling and how much is due, in the shop's language.
+- **One key for an answer.** Ravi presses 1 if he'll pay today or 2 for this week, and the promise is written into his khata straight away.
+- **The owner sees it happen.** The call shows on screen as it goes (ringing, picked up, what he pressed), and Munshi tells the owner the result.
+- **Straight to payment.** If Ravi pressed 1, a WhatsApp message with the amount and a UPI pay link is ready for the owner to send with one tap.
+- **The owner decides.** Reminder calls are a switch in the account settings. With it off, "yaad dila do" sends a WhatsApp reminder instead. Any customer can be marked as "no reminders".
+
+### Getting paid
+
+- **WhatsApp reminders and statements.** Polite, with the exact balance, sent from the owner's own WhatsApp.
+- **UPI pay link.** Opens the customer's UPI app with the amount already filled in.
+- **UPI payments from bank SMS (Android).** A payment that comes in is joined to the entry the owner spoke, or saved as a sale of its own. Only the payment details leave the phone, never the message.
+
+### See the shop
+
+- **Ask out loud.** "Aaj kitna bika?", "sabse zyada kiska baaki hai?", "Ravi ka is mahine ka hisaab". Munshi answers out loud and shows it on screen.
+- **Dashboard and khata.** Today's sales, dues and payments at a glance, and each customer's full history with the time of every entry.
+- **Stock and expiry.** "Kya expire hone wala hai?" gets a spoken answer, and a 9 am phone notification warns before stock goes bad.
+- **Export.** The whole khata, whenever the owner wants it.
+
+### Always on, and safe
+
+- **Web and Android, in sync.** Two phones can share one khata, and the latest shows up whenever you switch screens.
+- **Keeps working.** If the AI service is down, a simpler backup keeps entries going. With no network, typed entries wait on the phone and sync later.
+- **Locked to the owner.** The Android app can sit behind the phone's fingerprint or screen lock.
+- **No recordings kept.** Voice entries keep no audio. Only confirmed entries are saved.
 
 ## Our approach
 
